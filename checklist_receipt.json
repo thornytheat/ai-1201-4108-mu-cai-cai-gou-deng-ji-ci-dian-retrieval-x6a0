@@ -1,0 +1,155 @@
+{
+  "state": "grade-verified",
+  "items": [
+    {
+      "material_grade": "birch-panel-b",
+      "grade_caption": "Birch Plywood · 室内 B 级桦木板",
+      "row_version": 1,
+      "recall_channels": [
+        "structured"
+      ],
+      "order_score": -2.02666667,
+      "context": "readiness-observed",
+      "checks": [
+        "certified-profile",
+        "mpa"
+      ],
+      "available_until": 1796121600,
+      "area": "interior",
+      "panel_context": {
+        "moisture_margin_pct": 7.0,
+        "unit": "percentage points",
+        "rules_revision": 1,
+        "source_observations": [
+          {
+            "release": 1,
+            "batch": "readings-1",
+            "as_of": 1796099930
+          }
+        ]
+      }
+    },
+    {
+      "material_grade": "birch-laminate",
+      "grade_caption": "Birch Plywood · 双层桦木胶合板",
+      "row_version": 1,
+      "recall_channels": [
+        "structured"
+      ],
+      "order_score": -4.35666667,
+      "context": "readiness-observed",
+      "checks": [
+        "certified-profile",
+        "mpa"
+      ],
+      "available_until": 1796121600,
+      "area": "interior",
+      "panel_context": {
+        "moisture_margin_pct": 4.9,
+        "unit": "percentage points",
+        "rules_revision": 1,
+        "source_observations": [
+          {
+            "release": 1,
+            "batch": "readings-2",
+            "as_of": 1796099850
+          }
+        ]
+      }
+    },
+    {
+      "material_grade": "birch-panel-bb",
+      "grade_caption": "Birch Plywood · 室内 BB 级板材",
+      "row_version": 1,
+      "recall_channels": [
+        "structured"
+      ],
+      "order_score": -6.97666667,
+      "context": "readiness-observed",
+      "checks": [
+        "certified-profile",
+        "mpa"
+      ],
+      "available_until": 1796121600,
+      "area": "interior",
+      "panel_context": {
+        "moisture_margin_pct": 5.95,
+        "unit": "percentage points",
+        "rules_revision": 1,
+        "source_observations": [
+          {
+            "release": 1,
+            "batch": "readings-1",
+            "as_of": 1796099890
+          }
+        ]
+      }
+    }
+  ],
+  "release": 1,
+  "live_release": 1,
+  "at": 1796100000,
+  "request_id": "sourcing-checklist-20261202",
+  "matched_terms": [
+    "birch",
+    "plywood"
+  ],
+  "rewrites": [
+    {
+      "span": [
+        0,
+        13
+      ],
+      "before": "birhc plywood",
+      "after": "birch plywood",
+      "rule": "published-alias"
+    }
+  ],
+  "panel_processing_counts": {
+    "indexed": 5,
+    "recalled": 5,
+    "eligible": 3,
+    "contextualized": 3,
+    "selected": 3
+  },
+  "reasons": {
+    "certificate-required": 1,
+    "out-of-area": 1
+  },
+  "notes": [
+    "cost-moisture-certified-grade"
+  ],
+  "next_page": null,
+  "ordered_total": 3,
+  "lot_verifications": {
+    "birch-panel-b": {
+      "class": [
+        "interior-b"
+      ],
+      "verified_moisture_pct": 9.0,
+      "lot_cost": "6.36",
+      "bending_grade_mpa": 24.0
+    },
+    "birch-laminate": {
+      "class": [
+        "interior-b"
+      ],
+      "verified_moisture_pct": 11.1,
+      "lot_cost": "8.49",
+      "bending_grade_mpa": 29.6
+    },
+    "birch-panel-bb": {
+      "class": [
+        "interior-b"
+      ],
+      "verified_moisture_pct": 10.05,
+      "lot_cost": "11.21",
+      "bending_grade_mpa": 26.8
+    }
+  },
+  "greatest_grade_mpa": 29.6,
+  "requested_grade": "interior",
+  "unchanged_panel_keys": [],
+  "last_rule_release": 1,
+  "receipt": "91fdb99b80a45cc11b09add3"
+}
